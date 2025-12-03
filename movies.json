@@ -1,0 +1,22 @@
+{
+  "movies": [
+    {
+      "id": "miq1r7v6icgd3xmjf1b",
+      "title": "Meow Meow",
+      "genre": "Animal",
+      "year": 2020
+    },
+    {
+      "id": "miq23pkvzqf9agjdgu",
+      "title": "Mala",
+      "genre": "Cartoon",
+      "year": 2019
+    },
+    {
+      "id": "miq4g0vbsla5g9y2s8",
+      "title": "Thor",
+      "genre": "Action",
+      "year": 2018
+    }
+  ]
+}
